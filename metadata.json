@@ -1,0 +1,6 @@
+{
+  "name": "KP Visuals",
+  "description": "Cinema-grade video editing, kinetic motion design, and color grading studio crafting high-retention films and title sequences.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
